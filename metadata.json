@@ -1,0 +1,6 @@
+{
+  "name": "Maison Vane — The Victorian Gothic Tailcoat",
+  "description": "Single-piece luxury fashion house presenting The Victorian Gothic Tailcoat (₹9,500 INR) with scroll-driven cinematic presentation, editorial gallery, UPI checkout, and protected order management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
